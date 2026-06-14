@@ -1,6 +1,6 @@
-a = int(input("Введите первое число: "))
-b = input("Введите знак уравнения: (+, -, *, /)")
-c = int(input("Введите второе число: "))
+a = int(input("Geben Sie die erste Zahl ein: "))
+b = input("Wählen Sie einen Operator aus: (+, -, *, /)")
+c = int(input("Geben Sie die zweite Zahl ein: "))
 if b == "+":
     result = a + c
 elif b == "-":
@@ -10,5 +10,5 @@ elif b == "*":
 elif b == "/":
     result = a / c
 else:
-    result = "Ошибка! Вы ввелли не знак уравнения."
+    result = "Fehler! Ungültiger Operator."
 print(result)
